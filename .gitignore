@@ -1,0 +1,83 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# .gitignore
+# InvertedSearch — Multi-Document Text Indexing & Query Retrieval Engine
+# Author : sai  |  Date : 13/10/25
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Compiled object files ─────────────────────────────────────────────────────
+*.o
+*.obj
+
+# ── Linked executables ────────────────────────────────────────────────────────
+inverted_search
+inverted_search.exe
+output.exe
+a.out
+
+# ── Any executable binary (catch-all for GCC output) ─────────────────────────
+*.exe
+*.out
+
+# ── Saved database output files produced at runtime ──────────────────────────
+save
+save_*
+*.db
+
+# ── Debug / core dumps ───────────────────────────────────────────────────────
+core
+core.*
+vgcore.*
+
+# ── Valgrind output ───────────────────────────────────────────────────────────
+valgrind-out.txt
+massif.out.*
+callgrind.out.*
+
+# ── Editor and IDE artifacts ─────────────────────────────────────────────────
+
+# VS Code
+.vscode/
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+
+# ── macOS filesystem noise ────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Linux / Windows thumbnails ───────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+
+# ── Build directories (if ever introduced) ───────────────────────────────────
+build/
+dist/
+bin/
+
+# ── Dependency / package manager dirs (future-proofing) ─────────────────────
+node_modules/
+
+# ── Patch / diff artefacts ───────────────────────────────────────────────────
+*.patch
+*.diff
+*.orig
+*.rej
